@@ -1,0 +1,13 @@
+name: pangenome
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+channel_priority: strict
+dependencies:
+  - python=3.10
+  - ppanggolin=2.2.*
+  - ncbi-datasets-cli
+  - matplotlib>=3.7
+  - numpy>=1.24
+  - pandas>=1.5
